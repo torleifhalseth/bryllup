@@ -1,5 +1,5 @@
-import React from "react";
-// import PropTypes from "prop-types";
+"use client";
+
 import styled from "styled-components";
 import color from "../color";
 
@@ -24,6 +24,7 @@ const DateInfoCard = ({ date, events, className }) => {
                   <a
                     href={link}
                     target="_blank"
+                    rel="noopener noreferrer"
                     title={`Kart til ${location} `}
                   >
                     {location}
@@ -39,8 +40,6 @@ const DateInfoCard = ({ date, events, className }) => {
     </div>
   );
 };
-
-// DateInfoCard.propTypes = {};
 
 export default styled(DateInfoCard)`
   display: flex;
