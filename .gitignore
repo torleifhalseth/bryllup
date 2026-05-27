@@ -29,6 +29,14 @@ node_modules
 #build folder
 build
 
+# Next.js
+.next
+out
+next-env.d.ts
+
+# Vercel
+.vercel
+
 #Webstorm metadata
 .idea
 

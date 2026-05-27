@@ -1,5 +1,5 @@
-import React from "react";
-import PropTypes from "prop-types";
+"use client";
+
 import styled from "styled-components";
 import Page from "./Page";
 import DateInfoCard from "./DateInfoCard";
@@ -43,7 +43,4 @@ const Container = ({ children }) => (
   <StyledContainer>{children}</StyledContainer>
 );
 
-Container.propTypes = {
-  children: PropTypes.node
-};
 export default Container;

@@ -1,8 +1,9 @@
-import React from "react";
+"use client";
+
 import styled from "styled-components";
 import Heads from "./Heads";
 
-const Page = ({ heading, className, children, icon }) => (
+const Page = ({ heading, className, children }) => (
   <article className={`page ${className}`}>
     <header className="header">
       <div className="header__container">
